@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sure Odds</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { font-family: Arial; background:#f8f8f8; text-align:center; }
+    h1 { color:#333; }
+    .odd { background:#fff; margin:10px; padding:15px; border-radius:8px; box-shadow:0 0 4px #ccc; }
+    button { background:#007bff; color:#fff; border:none; padding:10px 20px; border-radius:5px; }
+  </style>
+</head>
+<body>
+  <h1>🔥 Sure Odds Zone</h1>
+  {% for o in odds %}
+    <div class="odd">{{ o }}</div>
+  {% endfor %}
+  
+  <br>
+  <h3>Subscribe for Premium Odds</h3>
+  <button onclick="payNow()">Subscribe (GHS 20)</button>
+
+  <script>
+    function payNow(){
+      window.location.href="https://paystack.com/pay/https://paystack.shop/pay/6whp294k4r"; 
+    }
+  </script>
+</body>
+</html>

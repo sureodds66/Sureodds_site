@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Upload</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { font-family: Arial; background:#f0f0f0; text-align:center; }
+    textarea { width:90%; height:150px; margin:10px; padding:10px; }
+    button { background:#28a745; color:white; padding:10px 20px; border:none; border-radius:5px; }
+  </style>
+</head>
+<body>
+  <h2>Upload New Odds</h2>
+  <form method="post">
+    <textarea name="odds" placeholder="Enter new sure odds..."></textarea><br>
+    <button type="submit">Upload</button>
+  </form>
+</body>
+</html>/
